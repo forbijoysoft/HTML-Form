@@ -1,0 +1,27 @@
+body{
+    background-color: rgb(221, 138, 48);
+}
+.allInput h1{
+    text-align: center;
+    background-color: rgb(21, 255, 0);
+    padding: 10px;
+    border-radius: 10px;
+    margin: 10px;
+
+}
+
+
+ /* Text & Date Input Type  */
+.sameStyle{
+    background-color: aquamarine;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+.inputAttribute{
+    background-color: rgb(246, 230, 11);
+    padding: 10px;
+    border-radius: 10px;
+    margin: 10px;
+}

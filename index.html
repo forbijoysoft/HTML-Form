@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FormA-Z</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- All Input Type Starts Here -->
+    <div class="allInput">
+        <h1>All Input Type</h1>
+<!-- Text & Date Input Type -->
+        <div class="sameStyle">
+            <p>Text & Date Input Type:
+                <ol>
+                    <li>text-সাধারণ লেখা(নাম,ঠিকানা)</li>
+                        <!-- practice div starts here -->
+                         <div>
+                            <p>
+                                <lavel>Full Name :</lavel>
+                                <input type="text">
+                            </p>
+                         </div>
+                    <li>password-পাসওয়ার্ড(ডট/স্টার দিয়ে ঢেকে রাখে)</li>
+                        <!-- practice div starts here -->
+                        <div>
+                            <p>
+                                <label for="">Password :</label>
+                                <input type="password">
+                            </p>
+                        </div>
+                        <!-- practice div ends here -->
+
+                    <li>email-ইমেইল ঠিকানা</li>
+                        <!-- practice div starts here -->
+                        <div>
+                            <p>
+                                <label for="">Email :</label>
+                                <input type="email">
+                            </p>
+                        </div>
+                        <!-- practice div ends here -->
+
+                    <li>number-শুধু সংখ্যা</li>
+                        <!-- practice div starts here -->
+                        <div>
+                            <p>
+                                <label for="">Number :</label>
+                                <input type="number">
+                            </p>
+                        </div>
+                        <!-- practice div ends here -->
+
+                    <li>tel-ফোন নাম্বার</li>
+                        <!-- practice div starts here -->
+                        <div>
+                            <p>
+                                <label for="">Phone :</label>
+                                <input type="tel">
+                            </p>
+                        </div>
+                        <!-- practice div ends here -->
+
+                    <li>url-ওয়েবসাইট লিংক নেওয়ার জন্য</li>
+                        <!-- practice div starts here -->
+                        <div>
+                            <p>
+                                <label for="">Website:</label>
+                                <input type="url">
+                            </p>
+                        </div>
+                        <!-- practice div ends here -->
+
+                    <li>search-সার্চ বক্স</li>
+                        <!-- practice div starts here -->
+                        <div>
+                            <p>
+                                <label for="">Search:</label>
+                                <input type="search">
+                            </p>
+                        </div>
+                        <!-- practice div ends here -->
+                </ol>
+            </p>    
+        </div>
+        
+<!-- Date & Time Input Type -->
+        <div class="sameStyle">
+            <p>Date & Time Input Type:
+                <ol>
+                    <li>date: তারিখ নির্বাচন (Birth Day, Appointment Date, Exam Date, Event Date, Booking Date ইত্যাদি)</li>
+                        <!-- Practice div starts here -->
+                         <div>
+                            <p>
+                                <label for="">Birth Day :</label>
+                                <input type="date"> 
+                            </p>
+                         </div>
+                        <!-- Practice div ends here -->
+
+                    <li>time: সময় নির্বাচন (Meeting Time, Class Time, Alarm Time, Office Time ইত্যাদি)</li>
+                        <!-- Practice div starts here -->
+                         <div>
+                            <p>
+                                <label for="">Metting Time :</label>
+                                <input type="time">
+                            </p>
+                         </div>
+                        <!-- Practice div ends here -->
+
+                    <li>datetime-local: তারিখ ও সময় নির্বাচন (Event DateTime, Meeting Schedule, Appointment DateTime, Interview Time ইত্যাদি)</li>
+                        <!-- Practice div starts here -->
+                         <div>
+                            <p>
+                                <label for="">Meeting Schedule :</label>
+                                <input type="datetime-local"> 
+                            </p>
+                         </div>
+                        <!-- Practice div ends here -->
+
+                    <li>month: মাস ও বছর নির্বাচন (Credit Card Expiry, Birth Month, Subscription Month, Billing Cycle ইত্যাদি)</li>
+                        <!-- Practice div starts here -->
+                         <div>
+                            <p>
+                                <label for="">Birth Month :</label>
+                                <input type="month"> 
+                            </p>
+                         </div>
+                        <!-- Practice div ends here -->
+
+                    <li>week: সপ্তাহ নির্বাচন (Project Week, Work Schedule Week, Training Week, Delivery Week ইত্যাদি)</li>
+                        <!-- Practice div starts here -->
+                         <div>
+                            <p>
+                                <label for="">Project Week :</label>
+                                <input type="week"> 
+                            </p>
+                         </div>
+                        <!-- Practice div ends here -->
+                    
+                </ol>
+            </p>
+            
+        </div>
+
+<!-- Choice/Selection Input Type -->
+        <div class="sameStyle">
+            <p>Choice/Selection Input Type:
+                <ol>
+                    <li>radio : একটিমাত্র অপশন নির্বাচন (Gender Selection, Payment Method, Delivery Option, Subscription Type ইত্যাদি)</li>
+                   
+                        <!-- practice div starts -->
+                        <div>
+                            <!-- name attribute বলে দেয় কোন কোন input একসাথে কাজ করবে। যাদের name একই, তারা একটি গ্রুপ তৈরি করে এবং সেই গ্রুপ থেকে শুধু একটি option select করা যায়।
+
+                            value attribute হচ্ছে সেই ডেটা, যেটা form submit হলে পাঠানো হয় এবং server বা JavaScript সেই value ব্যবহার করে। -->
+                            <p>
+                                <span>Gender:</span> <br>
+                                <input type="radio" name="gender">Male <br>
+                                <input type="radio" name="gender">Female <br>
+                                <input type="radio" name="gender">Other <br>
+
+                            </p>
+                        </div>
+                        <!-- Practice div ends -->
+
+                    <li>checkbox : একাধিক অপশন নির্বাচন (Hobbies Selection, Skills Selection, Terms Agreement, Feature Selection ইত্যাদি)</li>
+                        <!-- Practice div -->
+                        <div>
+                            <p>
+                                <span>Hobbies:</span> <br>
+                                <input type="checkbox">Reading <br>
+                                <input type="checkbox">Traveling <br>
+                            </p>
+                        </div>
+                        <!-- Practice Div Ends Here -->
+                    <li>range : স্লাইডার দিয়ে মান নির্বাচন (Volume Control, Price Range, Rating Level, Brightness Level ইত্যাদি)</li>
+                        <!-- Practice Div Starts Here -->
+                        <div>
+                            <p>
+                                 <label for="">Volum:</label>
+                                 <input type="range" min="0" max="100" value="50">
+                                 <!-- min="0" ->মানে সবচেয়ে কম মান, max="100" ->মানে সবচেয়ে বেশি মান, value="50" ->মানে শুরুতে valume মাঝামাঝি থাকবে -->
+                            </p>
+                        </div>
+                        <!-- Practice Dive Ends Here -->
+
+                    <li>color : রঙ নির্বাচন (Theme Color, Background Color, Text Color, Product Color ইত্যাদি)</li>
+                        <!-- Practice div starts here -->
+                         <div>
+                            <p>
+                                <label for="">Select Color:</label>
+                                <input type="color">
+                            </p>
+                         </div>
+                        <!-- Practice div ends here -->
+                </ol>
+            </p>
+            
+        </div>
+
+<!-- File & Media input type -->
+        <div class="sameStyle">
+            <p>File & Media Input Type:
+                <ol>
+                    <li>file : ফাইল আপলোড(ইমেজ, পিডিএফ ইত্যাদি)</li>
+                        <!-- Practice Div Starts Here -->
+                         <div>
+                            <p>
+                                <label for="">Picture:</label>
+                                <input type="file">
+                                <!-- some attributes: শুধু image allow করতে চাইলে -> ‍accept="image/*" ব্যবহার করতে হয়। Multiple file upload করতে চাইলে ->multiple ব্যবহার করতে হয়।,  -->
+                            </p>
+                         </div>
+                        <!-- Practice Div ends Here -->
+
+                    <li>image : ছবি দিয়ে submit বাটন (Image Button, Logo Submit, Icon Button, Custom Submit Button ইত্যাদি)</li>
+                    <!-- Practice Div Starts Here -->
+                         <div>
+                            <p>
+                                
+                            </p>
+                         </div>
+                        <!-- Practice Div ends Here -->
+                </ol>
+            </p>
+        </div>
+
+<!-- Buttons inpute type -->
+        <div class="sameStyle">
+            <p>Buttons Input Type:
+                <ol>
+                    <li>button : সাধারণ বাটন (Submit Button, Reset Button, Action Button, Click Button ইত্যাদি)</li>
+                        <!-- Practice Div Starts Here -->
+                         <div>
+                            <p>
+                                <label for="">Button :</label>
+                                <input type="button" value="Click Me">
+                                <!-- value attribute এর ভিতরে যা লিখব তা বাটনের মধ্যে সো করবে। -->
+                            </p>
+                         </div>
+                        <!-- Practice Div ends Here -->
+
+                    <li>submit : ফর্ম সাবমিট করে (Form Submit, Send Data, Register Submit, Login Submit ইত্যাদি)</li>
+                        <!-- Practice Div Starts Here -->
+                         <div>
+                            <p>
+                                <label for="">Submit Button:</label>
+                                <input type="submit">
+                            </p>
+                         </div>
+                        <!-- Practice Div ends Here -->
+
+                    <li>reset : ফর্ম ক্লিয়ার করে (Clear Form, Reset Data, Remove Input, Start Over ইত্যাদি)</li>
+                        <!-- Practice Div Starts Here -->
+                         <div>
+                            <p>
+                                <label for="">Reset Button:</label>
+                                <input type="reset">
+                            </p>
+                         </div>
+                        <!-- Practice Div ends Here -->
+
+                </ol>
+            </p>
+        </div>
+
+<!-- Hidden & Special Input Type -->
+        <div class="sameStyle">
+            <p>Hidden & Special Input Type:
+                <ol>
+                    <li>hidden : ইউজার দেখতে পায় না (ডেটা পাঠাতে ব্যবহৃত)</li>
+                        <!-- Practice Div Starts Here -->
+                         <div>
+                            <p>
+                                
+                            </p>
+                         </div>
+                        <!-- Practice Div ends Here -->
+
+                    <li>checkbox : হ্যাঁ/না টাইপ অপশন</li>
+                        <!-- Practice Div Starts Here -->
+                         <div>
+                            <p>
+                                
+                            </p>
+                         </div>
+                        <!-- Practice Div ends Here -->
+
+                    <li>radio : গ্রুপ থেকে একটিমাত্র</li>
+                        <!-- Practice Div Starts Here -->
+                         <div>
+                            <p>
+                                
+                            </p>
+                         </div>
+                        <!-- Practice Div ends Here -->
+                </ol>
+            </p>
+        </div>
+                  
+    </div>
+<!-- HTML Input Type End Here -->
+
+<!-- HTML Input Attributes -->
+    <div class="inputAttribute">
+        <h1>HTML Input Attributes</h1>
+        <ul>
+            <li>placeholder=" " : ইনপুট ফিল্ডে নির্দেশনা দেখানো (Enter Name, Type Email, Search Here, Write Message ইত্যাদি)</li>
+                <!-- Practice Div Starts Here -->
+                <div>
+                    <p>
+                        <lavel>Your Name :</lavel>
+                        <input type="text" placeholder="write your name here">
+                    </p>
+                </div>
+                <!-- Practice Div ends Here -->
+
+            <li>required : ইনপুট পূরণ বাধ্যতামূলক করা (Required Field, Must Fill, Mandatory Input)</li>
+                <!-- Practice Div Starts Here -->
+                <div>
+                    <p>
+                        <lavel>Email :</lavel>
+                        <input type="email" required>
+                    </p>
+                </div>
+                <!-- Practice Div ends Here -->
+
+            <li>value=" " : ইনপুটের ডিফল্ট মান সেট করা (Default Value, Pre-filled Data, Initial Text, Preset Information ইত্যাদি)</li>
+                <!-- Practice Div Starts Here -->
+                <div>
+                    <p>
+                        <lavel>User Name :</lavel>
+                        <input type="text" value="bijoy90">
+                    </p>
+                </div>
+                <!-- Practice Div ends Here -->
+            
+            <li>name</li>
+                <!-- Practice Div Starts Here -->
+                <div>
+                    <p>
+                        <!-- <lavel>User Name :</lavel>
+                        <input type="text" value="bijoy90"> -->
+                    </p>
+                </div>
+                <!-- Practice Div ends Here -->
+
+            <li>readonly : যখন ডাটা দেখাতে হবে,ইউজার যেন edit না করতে পারে, কিন্তু ডাটা server-এ পাঠাতে হবে - তখন ব্যবহার করব (User ID Display, Auto Generated Code, Account Number, Reference Number ইত্যাদি)</li>
+                <!-- Practice Div Starts Here -->
+                <div>
+                    <p>
+                        <lavel>User Name :</lavel>
+                        <input type="text" value="bijoy90" readonly>
+                    </p>
+                </div>
+                <!-- Practice Div ends Here -->
+
+
+            <li>disabled : যখন ডাটা দেখাতে হবে, ইউজার যেন edit না করতে পারে,form submit এ পাঠানো দরকার নেই - তখন ব্যবহার করব(Total Amount, User ID, Calculated Field)  </li>
+                <!-- Practice Div Starts Here -->
+                <div>
+                    <p>
+                        <lavel>Username :</lavel>
+                        <input type="text" value="bijoy90" disabled>
+                    </p>
+                </div>
+                <!-- Practice Div ends Here -->
+
+            <li>autofocus : কোন একটা পেজ লোড হওয়ার পর প্রথম যেখানে কোন কিছু লেখার প্রয়োজন হবে, সেখানেই autofocus ব্যবহার করব।</li>
+                <!-- Practice Div Starts Here -->
+                <div>
+                    <p>
+                        <!-- <lavel>Full Name :</lavel>
+                        <input type="text" autofocus> -->
+                    </p>
+                </div>
+                <!-- Practice Div ends Here -->
+                 
+            <li>minlength=" " : সর্বনিম্ন অক্ষর সংখ্যা নির্ধারণ (Minimum Characters, Password Length, Username Limit, Message Length ইত্যাদি)</li>
+                <!-- Practice Div Starts Here -->
+                <div>
+                    <p>
+                        <lavel>Full Name :</lavel>
+                        <input type="text" minlength="4">
+                    </p>
+                </div>
+                <!-- Practice Div ends Here -->
+            
+            <li>maxlength=" " : সর্বোচ্চ অক্ষর সংখ্যা নির্ধারণ (Maximum Characters, Name Limit, Message / Comment Length, Input Restriction ইত্যাদি)</li>
+                <!-- Practice Div Starts Here -->
+                <div>
+                    <p>
+                        <lavel>Username :</lavel>
+                        <input type="text" maxlength="10">
+                    </p>
+                </div>
+                <!-- Practice Div ends Here -->
+            <li>min/max, step, pattern, autocomplete, multiple, accept, checked, hidden, list</li>
+        </ul>
+    </div>
+
+
+
+
+
+</body>
+</html>
